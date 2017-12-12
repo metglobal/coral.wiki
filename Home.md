@@ -1,4 +1,4 @@
-## Welcome to the Coral wiki!
+### Welcome to the Coral wiki!
 
 ## What is Coral and What is the mission of it?
 
