@@ -1,4 +1,4 @@
-### Welcome to the Coral wiki!
+## Welcome to the Coral wiki!
 
 ## What is Coral and What is the mission of it?
 
@@ -10,4 +10,4 @@ When one of our clients is trying to find a product, Coral sends requests to nea
 
 Coral is 100% RESTful-API. It uses standard REST methods and gets rid of all the hassle involved in calling a SOAP web service.
 
-[Be one of our consumers!](http://www.hotelspro.com/new.contact_us.php#show-contact)
+### [Be one of our consumers!](http://www.hotelspro.com/new.contact_us.php#show-contact)
